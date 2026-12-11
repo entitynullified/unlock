@@ -1,0 +1,174 @@
+
+/*A*/
+.menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 155px;
+    height: 100vh;
+    padding: 0 8px;
+    color: rgb(194, 194, 194);
+    border-right: 1px solid rgb(20, 20, 20);
+    background-color: rgb(30, 30, 30);
+    transition: width .25s ease-in-out;
+    &__opened {
+        width: 40px !important;
+    }
+}
+
+.menuIconHide {
+    visibility: hidden;
+}
+
+.menuMinimizeOpen {
+    position: relative;
+    left: -24px;
+    min-width: 20px;
+}
+
+.icons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    img {
+        margin-top: 20px;
+        margin-left: 15px;
+    }
+    & >*:nth-child(2) {
+        cursor: pointer;
+        color: rgb(128, 128, 128);
+        margin-top: 18px;
+        margin-right: 5px;
+        &:hover {}
+    }
+}
+
+.menuItems {
+    margin-top: 10px;
+    overflow: hidden;
+}
+
+.menuItem {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px;
+    margin-bottom: 5px;
+    background-color: transparent;
+    border-radius: 8px;
+    cursor: pointer;
+    white-space: nowrap;
+    &__current {
+        background-color: rgb(37, 37, 37);
+    }
+    & svg {
+        min-width: 20px;
+    }
+    &:hover {
+        background-color: rgb(37, 37, 37);
+    }
+}
+
+.mainContent {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 30px;
+    color: rgb(218, 218, 218);
+}
+
+.content {
+    margin-left: 205px;
+    width: calc(100% - 225px);
+    color: rgb(194, 194, 194);
+    transition: all .25s ease-in-out;
+    &__full {
+        margin-left: 90px;
+        width: calc(100% - 110px);
+    }
+}
+
+.button {
+    margin-top: 20px;
+    margin-bottom: 40px;
+    padding: 9px 20px;
+    border-radius: 8px;
+    border-width: 0;
+    font-size: 1.1rem;
+    font-family: inherit;
+    cursor: pointer;
+    background-color: rgb(38, 84, 168);
+    color: rgb(218, 218, 218);
+    &__disabled {
+        pointer-events: none;
+        opacity: 0.5;
+    }
+    &:hover {
+        background-color: rgb(45, 73, 126);
+    }
+}
+
+.status {
+    color: rgb(218, 218, 218);
+    font-size: 2rem;
+    margin-top: 30px;
+}
+.title {
+    margin-top: 10px;
+    color: #bbb;
+    font-size: 1.1rem;
+    white-space: nowrap;
+}
+
+.selectboxContainer {
+    width: 300px;
+}
+
+.selectboxTitle {
+    color: #aaa;
+    margin-bottom: 5px;
+}
+
+.version {
+    position: fixed;
+    bottom: 10px;
+}
+
+.settings {
+    color: rgb(122, 127, 153);
+    transform: rotate(0deg);
+    transition: all 2s ease-in-out;
+    &__rotate {
+        animation: rotate 5s cubic-bezier(0.175, 0.885, 0.32, 1.275) infinite;
+    }
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+    color: rgb(122, 127, 153);
+  }
+  25% {
+    transform: rotate(120deg);
+    color: rgb(204, 141, 112);
+  }
+  50% {
+    transform: rotate(0deg);
+    color: rgb(204, 126, 112);
+  }
+  75% {
+    transform: rotate(-120deg);
+    color: rgb(112, 126, 204);
+  }
+  100% {
+    transform: rotate(0deg);
+    color: rgb(204, 161, 112);
+  }
+}
+
+.spinner {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}

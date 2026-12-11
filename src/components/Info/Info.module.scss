@@ -1,0 +1,40 @@
+.infoWrapper {
+    margin-top: 20px;
+    .description {
+        font-size: 17px;
+        font-weight: bold;
+    }
+    .info {
+        margin-top: 15px;
+        border-radius: 8px;
+        border: 1px solid rgb(65, 65, 65);
+    }
+    .infoItem {
+        display: flex;
+        align-items: center;
+        padding: 20px 20px;
+        border-bottom: 1px solid rgb(65, 65, 65);;
+        & > div:nth-child(1) {
+            width: 140px;
+            font-weight: bold;
+        }
+        & > div:nth-child(2) {
+            display: flex;
+            align-items: center;
+            color: #aaa;
+            & > *:nth-child(2) {
+                position: relative;
+                top: 2px;
+                left: 5px;
+                cursor: pointer;
+                visibility: hidden;
+            }
+            &:hover > *:nth-child(2) {
+                visibility: visible;
+            }
+        }
+        &:last-of-type {
+            border-bottom: 0;
+        }
+    }
+}
