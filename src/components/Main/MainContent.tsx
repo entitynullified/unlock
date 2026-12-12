@@ -44,7 +44,7 @@ export const MainContent: React.FC<MainContentProps> = ({strategies, strategyTes
         <div className={styles.selectboxTitle}>Стратегия ANTI-DPI</div>
         <Selectbox text="Выберите из списка" options={strategies} disabled={isInit} onSelectChange={setSelectboxStrategy} />
       </div>
-      <div className={styles.version}></div>
+      <div className={styles.version}>Unlock YT/TG/Discord</div>
     </div>
   )
 }
