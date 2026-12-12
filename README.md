@@ -1,5 +1,5 @@
 ## UNLOCK. Get Youtube/Discord/TG working again 🥤<br>
-<b>Stack:</b> Electron-Vite • ElectronBuilder • React • JSX • Typescript • node.js • sass<br>
+<b>Stack:</b> Electron-Vite • ElectronBuilder • React • TSX • Typescript • node.js • sass<br>
 <b>MIT:</b>
 [zapret](https://github.com/bol-van/zapret)</b> • [tg-ws-proxy](https://github.com/Flowseal/tg-ws-proxy)</b> • [zapret-discord-youtube](https://github.com/Flowseal/zapret-discord-youtube)
 
